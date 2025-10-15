@@ -1,0 +1,30 @@
+{
+  "model_type": "LSTM_AQI_Forecaster",
+  "sequence_length": 168,
+  "forecast_horizon": 24,
+  "input_dim": 7,
+  "hidden_dim1": 128,
+  "hidden_dim2": 64,
+  "dropout": 0.2,
+  "feature_columns": [
+    "aqi",
+    "pm25",
+    "pm10",
+    "no2",
+    "so2",
+    "co",
+    "o3"
+  ],
+  "train_date": "2025-10-05T14:24:00.190452",
+  "test_metrics": {
+    "mae": 22.1036593420705,
+    "rmse": 26.655511578603328,
+    "r2": 0.30021205316674926
+  },
+  "training_config": {
+    "epochs": 100,
+    "batch_size": 32,
+    "learning_rate": 0.001,
+    "best_val_loss": 0.6557720005512238
+  }
+}

@@ -1,0 +1,37 @@
+torch==2.5.0
+torchvision==0.20.0
+scikit-learn==1.5.2
+xgboost==2.1.1
+lightgbm==4.5.0
+
+# Data processing
+pandas==2.2.3
+numpy==2.1.2
+geopandas==1.0.1
+
+# Deep Learning extras
+pytorch-lightning==2.4.0
+transformers==4.45.2
+torch-geometric==2.6.1
+
+# Model serving
+kserve==0.14.0
+fastapi==0.115.0
+uvicorn==0.32.0
+
+# Visualization
+matplotlib==3.9.2
+seaborn==0.13.2
+plotly==5.24.1
+
+# Experiment tracking
+mlflow==2.17.0
+wandb==0.18.3
+
+# Jupyter
+jupyter==1.1.1
+jupyterlab==4.2.5
+ipywidgets==8.1.5
+
+# Testing
+pytest==8.3.3

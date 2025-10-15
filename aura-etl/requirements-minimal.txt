@@ -1,0 +1,6 @@
+# Core dependencies for ETL
+httpx
+psycopg[binary]
+python-dotenv
+pandas
+numpy

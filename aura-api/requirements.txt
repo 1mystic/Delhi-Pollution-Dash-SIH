@@ -1,0 +1,34 @@
+fastapi
+uvicorn
+python-dotenv
+pydantic
+pydantic-settings
+
+# Database
+sqlalchemy
+psycopg[binary]
+alembic
+
+# Async support
+asyncpg
+aioredis
+
+# ML & Data Science
+numpy
+pandas
+geopandas
+scikit-learn
+torch
+
+# API clients
+httpx
+python-multipart
+bcrypt
+
+# Monitoring
+prometheus-fastapi-instrumentator
+
+# Testing
+pytest
+pytest-asyncio
+httpx
